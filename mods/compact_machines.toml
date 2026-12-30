@@ -1,7 +1,7 @@
 id = "compact_machines"
 kind = "mod"
 name = "Compact Machines"
-summary = "Shrunk 3x3, 5x5, and 7x7 interior rooms inside a dedicated void dimension with automatic ceiling lantern, Shrinking Device, and cross-dimension tunnel forwarding."
+summary = "Shrunk 3x3, 5x5, and 7x7 rooms inside a void dimension, with ceiling lantern, Shrinking Device, and cross-dimension tunnel forwarding."
 description = """
 A clean-room sandboxed **WebAssembly (`mod.wasm`)** Rust mod for Horizon (Minecraft `26.4.1`) bringing pocket rooms for compact Skyblock farms and bases.
 
