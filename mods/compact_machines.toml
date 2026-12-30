@@ -10,6 +10,8 @@ A clean-room sandboxed **WebAssembly (`mod.wasm`)** Rust mod for Horizon (Minecr
 - **Dedicated Void Dimension**: rooms generate lazily in `compact_machines:compact_world` with unbreakable reinforced walls, an embedded north `machine_tunnel`, and an automatic hanging ceiling lantern.
 - **Personal Shrinking Device**: right-click a machine to enter; right-click in air or use `/cm exit` (`/leave`) to return safely to your exact saved exterior position.
 - **Persistent Room Index**: saved in `rooms.dat` via `world_data_files()`.
+
+Independent rewrite of the idea of [Compact Machines](https://github.com/CompactMods/CompactMachines) by CompactMods (MIT). It includes no upstream code or textures.
 """
 authors = ["Simopich"]
 owners = ["Simopich"]
