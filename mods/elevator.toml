@@ -9,6 +9,8 @@ A sandboxed **WebAssembly (`mod.wasm`)** Rust mod for Horizon (Minecraft `26.4.1
 - **16 Wool Colors**: craft a white elevator with 8 wool + 1 ender pearl, then recolor with any dye.
 - **Jump / Sneak Travel**: jump to go up, sneak to go down; obstructed floors are skipped safely.
 - **Original Pixel Art**: soft tufted wool textures with embroidered chevrons and a `4x4` ender pearl side inlay.
+
+Independent rewrite of the idea of [ElevatorMod](https://github.com/VsnGamer/ElevatorMod) by VsnGamer (MIT). It includes no upstream code or textures.
 """
 authors = ["Simopich"]
 owners = ["Simopich"]
