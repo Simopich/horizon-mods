@@ -1,7 +1,7 @@
 id = "botanypots_wasm"
 kind = "mod"
 name = "Botany Pots (WASM Edition)"
-summary = "Full sandboxed WebAssembly port of Botany Pots 21.1.44: 183 pots, GUI, 3D renderer, hopper export, 51 soils, and 92 crops incl. vanilla & Sky Orchards saplings + custom_crops config."
+summary = "Full sandboxed WebAssembly port of Botany Pots 21.1.44: 183 pots, GUI, 3D renderer, hopper export, 51 soils, 92 crops and configurable custom crops."
 description = """
 An independent sandboxed **WebAssembly (`mod.wasm`)** Rust port of [Botany Pots `21.1.44`](https://github.com/Darkhax-Minecraft/BotanyPots) by Darkhax (`LGPL-2.1-only`) for Horizon (Minecraft `26.4.1`).
 
