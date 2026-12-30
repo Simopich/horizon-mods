@@ -10,6 +10,8 @@ A sandboxed **WebAssembly (`mod.wasm`)** Rust mod for Horizon (Minecraft `26.4.1
 - **5 Items**: `chance_pendant_tier1/2/3` (`+10` / `+25` / `+50` chance shift), `silk_pendant` (safe pickup), and `scanner` (inspects exact chance value).
 - **55 Distinct Rewards** across Very Lucky, Lucky, Neutral/Silly, Unlucky, and Chaos (including Dreaded Countdown, TNT rain, craters, meteor strike, boss mini-fight, diamond showers, and treasure shrines).
 - **Server Config & Commands**: `config/chance_cubes-server.toml` (`enable_griefing`, `enable_giant_cubes`, `max_entity_spawn`) and `/chancecubes info|list|roll`.
+
+Independent rewrite of the idea of [Chance Cubes](https://github.com/Turkey2349/ChanceCubes) by TurkeyDev. It includes no upstream code or textures.
 """
 authors = ["Simopich"]
 owners = ["Simopich"]
