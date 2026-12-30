@@ -10,6 +10,8 @@ A clean-room sandboxed **WebAssembly (`mod.wasm`)** Rust mod for Horizon (Minecr
 - **Deep Learner & Attunement**: right-click matching mobs with a `blank_data_model` to attune; carry a `deep_learner` to double kill training data (`Faulty` -> `Basic` -> `Advanced` -> `Superior` -> `Self Aware`).
 - **Simulation Chamber**: `100,000` FE buffer, custom dark-tech beveled GUI with live energy & progress bars, producing generalized (`overworld`/`nether`/`end`) and mob-specific predictions.
 - **Loot Fabricator**: `100,000` FE buffer, custom dark-tech GUI with clickable item-icon output selectors (including Nether Stars, Wither Skulls, Ender Pearls, Blaze Rods, and Dragon's Breath) and automatic `ITEMS` export.
+
+Independent rewrite of the idea of [Hostile Neural Networks](https://github.com/Shadows-of-Fire/Hostile-Neural-Networks) by Shadows-of-Fire. It includes no upstream code or textures.
 """
 authors = ["Simopich"]
 owners = ["Simopich"]
