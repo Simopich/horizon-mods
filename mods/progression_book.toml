@@ -3,6 +3,8 @@ kind = "mod"
 name = "Progression Book (FTB Quests + Teams)"
 summary = "FTB Quests-inspired dark node-graph quest book with custom chapter ordering, Prestige perks, and synchronized multiplayer Teams."
 description = """
+> **Early Release / Experimental:** This mod is newly built and actively evolving. Found a bug or have balance/feature ideas? Please [open an issue on GitHub](https://github.com/Simopich/horizon-progression-book/issues) — feedback is very welcome!
+
 A sandboxed **WebAssembly (`mod.wasm`)** Rust mod for Horizon (Minecraft `26.4.1`) providing a sleek **FTB Quests-style** Skyblock progression book with **Prestige Points** and **multiplayer Team synchronization**.
 
 ### Features
