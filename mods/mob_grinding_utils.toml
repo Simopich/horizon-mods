@@ -3,6 +3,8 @@ kind = "mod"
 name = "Mob Grinding Utils"
 summary = "Skyblock mob-farm essentials: seamless Tinted Glass, Mob Fan, Mob Masher, Absorption Hopper with 6-face output drawer, Dreadful Dirt, 3D XP Tank, and XP Tap."
 description = """
+> **Early Release / Experimental:** This mod is newly built and actively evolving. Found a bug or have balance/feature ideas? Please [open an issue on GitHub](https://github.com/Simopich/horizon-mob-grinding-utils/issues) — feedback is very welcome!
+
 A sandboxed **WebAssembly (`mod.wasm`)** Rust mod for Horizon (Minecraft `26.4.1`) bringing essential Skyblock mob-farming utilities with 100% original handcrafted `16x16` pixel art.
 
 ### Features
@@ -23,6 +25,22 @@ icon = "icons/mob_grinding_utils.png"
 categories = ["technology", "game-mechanics"]
 tags = ["skyblock", "mobs", "automation"]
 screenshots = ["screenshots/mob_grinding_utils/1.png", "screenshots/mob_grinding_utils/2.png"]
+
+[[versions]]
+version = "0.1.2"
+published = "2026-12-31"
+game = "26.4.1"
+file = "mob_grinding_utils-0.1.2.hmod"
+sha256 = "1a4df1698e1c65d0f8db272f1cb0359858551c350c60b7112e4efa36d875ac29"
+changelog = "Updates 7 block loot tables to the Horizon 26.4.1 format so Mob Grinding Utils blocks drop properly when broken."
+
+[[versions]]
+version = "0.1.1"
+published = "2026-12-30"
+game = "26.4.1"
+file = "mob_grinding_utils-0.1.1.hmod"
+sha256 = "863134a75f9d79c764c72cb4b389eec085274ff31d9689003623af06a5d41a90"
+changelog = "Replaces the cube XP Tap with a directional 3D wall-mounted faucet (facing north/south/east/west, open true/false). Opening via right-click or redstone rotates the valve handle, shows a green XP stream, and drops real XP orbs directly beneath the spout."
 
 [[versions]]
 version = "0.1.0"
