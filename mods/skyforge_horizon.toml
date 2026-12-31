@@ -30,6 +30,14 @@ categories = ["adventure", "multiplayer"]
 tags = ["skyblock", "quests", "tech", "progression", "wasm"]
 
 [[versions]]
+version = "0.1.2-alpha"
+published = "2026-12-31"
+game = "26.4.1"
+file = "skyforge_horizon-0.1.2-alpha.hpack"
+sha256 = "670a2442e46819686d67e3227fb6fd6c677017982513a5ec2f0d05aa91260826"
+changelog = "69 pure-WASM mods (60 server/both + 9 client-only): removed compact_blocks and vastcompressed to fix 15 compressed-block recipe collisions with exdeorum (Chapter 7 quests 229-233 adapted to exdeorum:compressed_*), disabled the classic starter chest via .horizon-mod-data/skyblock_islands/server.toml (skyblock_islands 0.2.1), rebalanced Prestige Points (683 -> 224 PP across 259 quests) and Prestige Shop with Creative Flight 150 PP (progression_book 0.2.5), fixed wand vs Minecraft 26.4 spear recipe conflicts (building_wands 0.1.1), and updated veinbreaker to 0.1.2 (save_tool fix for non-damageable items)."
+
+[[versions]]
 version = "0.1.1-alpha"
 published = "2026-12-31"
 game = "26.4.1"
