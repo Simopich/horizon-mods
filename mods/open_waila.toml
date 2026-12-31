@@ -5,6 +5,10 @@ summary = "MIT-licensed top-center HUD tooltip showing block/entity info, ENERGY
 description = """
 An original, MIT-licensed, pure-WebAssembly "What Am I Looking At" HUD tooltip mod for Horizon (`26.4.1`, `api = "0.2"`), inspired by the classic WAILA / Jade concept (no code or assets copied).
 
+### Why a New Mod?
+- **Permissive license (`MIT`):** Existing pure-WASM tooltip alternatives (`gearbox_waila`, `jade_horizon`) use `CC-BY-NC-SA-4.0`; Open WAILA is MIT-licensed so modpacks, servers, and contributors can freely bundle, fork, and extend it without non-commercial restrictions.
+- **Cross-mod integration:** Existing pure-WASM options do not yet expose a documented plugin contract for other mods to publish custom progress bars and state lines (e.g. barrel composting/witch water, leaf infestation, simulation progress). Open WAILA adds a zero-coupling server-side NBT contract (`PLUGIN_API.md`) alongside automatic `ENERGY` / `FLUIDS` / `ITEMS` capability inspection.
+
 ### Features
 - **Top-center HUD card** (`K` toggle, configurable position, scale, opacity, and Shift-for-details in **Options > Mods > Open WAILA > Config**).
 - **Real 16x16 icons**, originating mod name, harvestability (`✓` / `✗` + required tool & tier), and live mining progress bar.
