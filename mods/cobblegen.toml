@@ -28,8 +28,8 @@ version = "0.1.1"
 published = "2026-12-31"
 game = "26.4.1"
 file = "cobblegen.hmod"
-sha256 = "4183e8467c990db1350842b23cf2892aa5806a989a82f8d08c7a8d2f2a78e628"
-changelog = "Updates 5 block loot tables to the Horizon 26.4.1 format so cobblestone generators drop properly when broken."
+sha256 = "cc60415c334ac6f7b3cb28099b232463e920f42e6b31d99370207c423f322b98"
+changelog = "Updates 5 block loot tables to the Horizon 26.4.1 format so cobblestone generators drop properly when broken. Add explicit open_waila NBT plugin API support."
 
 [[versions]]
 version = "0.1.0"
