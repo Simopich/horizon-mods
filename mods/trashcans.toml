@@ -3,6 +3,8 @@ kind = "mod"
 name = "Trash Cans"
 summary = "Original clean-room Item, Liquid, and Energy Trash Cans with ITEMS, FLUIDS, and ENERGY capabilities."
 description = """
+> **Early Release / Experimental:** This mod is newly built and actively evolving. Found a bug or have balance/feature ideas? Please [open an issue on GitHub](https://github.com/Simopich/horizon-trashcans/issues) — feedback is very welcome!
+
 An original clean-room sandboxed **WebAssembly (`mod.wasm`)** Rust mod for Horizon (Minecraft `26.4.1`) adding void trash cans for items, liquids, and FE energy.
 
 ### Features
@@ -20,6 +22,14 @@ icon = "icons/trashcans.png"
 categories = ["game-mechanics", "technology"]
 tags = ["skyblock", "automation", "utility"]
 screenshots = ["screenshots/trashcans/1.png", "screenshots/trashcans/2.png"]
+
+[[versions]]
+version = "0.1.1"
+published = "2026-12-31"
+game = "26.4.1"
+file = "trashcans.hmod"
+sha256 = "24b086381b3c06c9f53f931ab0f786e06b149dcf878983983513d339737c745f"
+changelog = "Updates 3 block loot tables to the Horizon 26.4.1 format so item, liquid, and energy trash cans drop properly when broken."
 
 [[versions]]
 version = "0.1.0"
