@@ -3,6 +3,8 @@ kind = "mod"
 name = "Sky Orchards"
 summary = "Ten tiers of Skyblock resource trees (dirt to diamond) with saplings, leaves, acorns, resins, amber, and Botany Pots support."
 description = """
+> **Early Release / Experimental:** This mod is newly built and actively evolving. Found a bug or have balance/feature ideas? Please [open an issue on GitHub](https://github.com/Simopich/horizon-sky-orchards/issues) — feedback is very welcome!
+
 An original MIT-licensed sandboxed **WebAssembly (`mod.wasm`)** mod for Horizon (Minecraft `26.4.1`) bringing classic Skyblock resource trees.
 
 Built purely on `horizon-mod-api` with 50 original hand-drawn `16×16` pixel art textures.
@@ -25,6 +27,14 @@ screenshots = [
   "screenshots/sky_orchards/1.png",
   "screenshots/sky_orchards/2.png",
 ]
+
+[[versions]]
+version = "0.1.1"
+published = "2026-12-31"
+game = "26.4.1"
+file = "sky_orchards.hmod"
+sha256 = "2094cccd58ed2653f81b458b6d8a02d938c24260971852cb26c04acd8d8e33db"
+changelog = "Updates 20 block loot tables (saplings and leaves) to the Horizon 26.4.1 format so saplings, acorns, and resin drop properly when broken."
 
 [[versions]]
 version = "0.1.0"
