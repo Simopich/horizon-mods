@@ -28,8 +28,8 @@ version = "0.1.1"
 published = "2026-12-31"
 game = "26.4.1"
 file = "trashcans.hmod"
-sha256 = "24b086381b3c06c9f53f931ab0f786e06b149dcf878983983513d339737c745f"
-changelog = "Updates 3 block loot tables to the Horizon 26.4.1 format so item, liquid, and energy trash cans drop properly when broken."
+sha256 = "a4e93eb99d6accfe438b79decc2c22751f90fba10cc29881daae749bf4a32904"
+changelog = "Updates 3 block loot tables to the Horizon 26.4.1 format so item, liquid, and energy trash cans drop properly when broken. Add explicit open_waila NBT plugin API support."
 
 [[versions]]
 version = "0.1.0"
