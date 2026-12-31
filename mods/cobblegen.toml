@@ -3,6 +3,8 @@ kind = "mod"
 name = "Cobble Gen"
 summary = "Five-tier automatic cobblestone generator with upward chest export, comparator output, and buffer GUI."
 description = """
+> **Early Release / Experimental:** This mod is newly built and actively evolving. Found a bug or have balance/feature ideas? Please [open an issue on GitHub](https://github.com/Simopich/horizon-cobblegen/issues) — feedback is very welcome!
+
 A lightweight sandboxed **WebAssembly (`mod.wasm`)** Rust mod for Horizon (Minecraft `26.4.1`) adding five progressive cobblestone generator tiers (`Wood/Stone`, `Iron`, `Gold`, `Diamond`, `Netherite`).
 
 ### Features
@@ -20,6 +22,14 @@ icon = "icons/cobblegen.png"
 categories = ["game-mechanics", "technology"]
 tags = ["skyblock", "automation", "resources"]
 screenshots = ["screenshots/cobblegen/1.png", "screenshots/cobblegen/2.png"]
+
+[[versions]]
+version = "0.1.1"
+published = "2026-12-31"
+game = "26.4.1"
+file = "cobblegen.hmod"
+sha256 = "4183e8467c990db1350842b23cf2892aa5806a989a82f8d08c7a8d2f2a78e628"
+changelog = "Updates 5 block loot tables to the Horizon 26.4.1 format so cobblestone generators drop properly when broken."
 
 [[versions]]
 version = "0.1.0"
