@@ -3,6 +3,8 @@ kind = "mod"
 name = "Ex Deorum"
 summary = "Full sandboxed WebAssembly port of Ex Deorum 5.1: sieves, barrels, crucibles, witch water, hammers, crooks, end cake, and FE mechanical machines."
 description = """
+> **Early Release / Experimental:** This mod is newly built and actively evolving. Found a bug or have balance/feature ideas? Please [open an issue on GitHub](https://github.com/Simopich/horizon-exdeorum/issues) — feedback is very welcome!
+
 An independent sandboxed **WebAssembly (`mod.wasm`)** Rust port of [Ex Deorum `5.1`](https://github.com/thedarkcolour/ExDeorum) by thedarkcolour (`GPL-3.0-only`) for Horizon (Minecraft `26.4.1`).
 
 Built purely on `horizon-mod-api` (no OS/FFI crates, no `[[native.mixin]]`) so the same package targets Desktop (Windows / Linux / macOS) as well as Android (ARM64 / Vulkan) and best-effort iOS (ARM64 / Metal).
@@ -30,6 +32,14 @@ screenshots = [
   "screenshots/exdeorum/3.png",
   "screenshots/exdeorum/4.png",
 ]
+
+[[versions]]
+version = "0.2.3"
+published = "2026-12-31"
+game = "26.4.1"
+file = "exdeorum.hmod"
+sha256 = "67982c5e95c55cd74b912d28f6515aaa3c365b7f28f9ece0f225f7795b3c5d58"
+changelog = "Updates 78 block loot tables to the Horizon 26.4.1 format and removes the legacy exdeorum:machine entry from mechanical hammer and mechanical sieve loot tables."
 
 [[versions]]
 version = "0.2.2"
