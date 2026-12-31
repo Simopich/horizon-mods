@@ -3,6 +3,8 @@ kind = "mod"
 name = "Snad"
 summary = "Fast sand and red sand that accelerate sugar cane and cactus growth for Skyblock."
 description = """
+> **Early Release / Experimental:** This mod is newly built and actively evolving. Found a bug or have balance/feature ideas? Please [open an issue on GitHub](https://github.com/Simopich/horizon-snad/issues) — feedback is very welcome!
+
 A lightweight sandboxed **WebAssembly (`mod.wasm`)** Rust mod for Horizon (Minecraft `26.4.1`) adding `Snad` and `Red Snad`.
 
 ### Features
@@ -19,6 +21,14 @@ icon = "icons/snad.png"
 categories = ["game-mechanics"]
 tags = ["skyblock", "farming", "resources"]
 screenshots = ["screenshots/snad/1.png"]
+
+[[versions]]
+version = "0.1.1"
+published = "2026-12-31"
+game = "26.4.1"
+file = "snad.hmod"
+sha256 = "86e61fa00a04c386d436caeb2c2027c66e1a28a01bd69f6484ecee9e6c95b601"
+changelog = "Updates block loot tables for Snad and Red Snad to the Horizon 26.4.1 format so both blocks drop properly when broken."
 
 [[versions]]
 version = "0.1.0"
