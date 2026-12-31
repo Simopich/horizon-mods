@@ -3,6 +3,8 @@ kind = "mod"
 name = "LootBags"
 summary = "Five-tier loot bags dropped by hostile mobs and bosses, with Bag Recycler, Bag Opener, and JSON-customizable modpack loot tables."
 description = """
+> **Early Release / Experimental:** This mod is newly built and actively evolving. Found a bug or have balance/feature ideas? Please [open an issue on GitHub](https://github.com/Simopich/horizon-lootbags/issues) — feedback is very welcome!
+
 An original MIT-licensed sandboxed **WebAssembly (`mod.wasm`)** mod for Horizon (Minecraft `26.4.1`) inspired by classic tiered Skyblock loot bags.
 
 Built purely on `horizon-mod-api` with original hand-drawn `16×16` pixel art textures.
@@ -27,6 +29,22 @@ screenshots = [
   "screenshots/lootbags/2.png",
   "screenshots/lootbags/3.png",
 ]
+
+[[versions]]
+version = "0.1.3"
+published = "2026-12-31"
+game = "26.4.1"
+file = "lootbags-0.1.3.hmod"
+sha256 = "c7c84ed37621bf9b67e9ff9ec0d7b4ad11745726efdb8fa2f0bf83c7c355fd34"
+changelog = "Updates 2 block loot tables to the Horizon 26.4.1 format and fixes a WASM fault caused by calling data_files() inside Phase::Config by lazily loading mod data outside Config."
+
+[[versions]]
+version = "0.1.2"
+published = "2026-12-30"
+game = "26.4.1"
+file = "lootbags-0.1.2.hmod"
+sha256 = "62620509ced534bd9a4cd7e12fcd76482e2defd7108e652f808150681bd6d1d6"
+changelog = "Allows .hpack modpacks to override server.toml and tables.json via horizon-mods/.horizon-mod-data/lootbags/ without overrides/config/."
 
 [[versions]]
 version = "0.1.1"
