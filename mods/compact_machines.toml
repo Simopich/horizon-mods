@@ -31,8 +31,8 @@ version = "0.2.2"
 published = "2026-12-31"
 game = "26.4.1"
 file = "compact_machines-0.2.2.hmod"
-sha256 = "e9f1c980838615c037b604907682f93e97cd6cf8bd04f1e86ff89f7f9bf6a74b"
-changelog = "Updates 3 block loot tables to the Horizon 26.4.1 format so Compact Machines blocks drop properly when broken."
+sha256 = "9c425574c23f2d66b7cfee8ad794f80c986df785982d115cf02b80d8c6a2f402"
+changelog = "Updates 3 block loot tables to the Horizon 26.4.1 format so Compact Machines blocks drop properly when broken. Add explicit open_waila NBT plugin API support."
 
 [[versions]]
 version = "0.2.1"
