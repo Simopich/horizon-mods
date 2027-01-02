@@ -113,7 +113,7 @@ with a link to the grant).
 If a project in this registry uses your work without your permission:
 
 - [Open a takedown request](../../issues/new?template=takedown.yml) (public), or
-- write privately to the maintainer through [lu4ovic.com](https://lu4ovic.com/#contact).
+- write privately to [contact@playhorizon.dev](mailto:contact@playhorizon.dev).
 
 Say which project, which of your work it uses, and how to reach you. A claim that holds gets the project removed and
 listed in [`revoked.toml`](revoked.toml): the registry stops listing it and the launcher stops offering it and turns
