@@ -1,7 +1,7 @@
 id = "skyforge_horizon"
 kind = "modpack"
 name = "SkyForge: Horizon"
-summary = "69-mod pure-WASM Skyblock pack with 259 quests, custom LootBags, Skyblock (Void) preset, and team-synced Prestige. Inspired by SkyFactory 4."
+summary = "70-mod pure-WASM Skyblock pack with 259 quests, custom LootBags, Skyblock (Void) preset, and team-synced Prestige. Inspired by SkyFactory 4."
 description = """
 > **Early Alpha / Experimental:** *SkyForge: Horizon* (`0.1.3-alpha`) is an early alpha release. Quest balancing, LootBags rewards, and mod selection may change rapidly. Please report bugs or suggestions in [Issues](https://github.com/Simopich/horizon-skyforge/issues).
 
