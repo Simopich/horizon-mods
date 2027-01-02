@@ -9,7 +9,7 @@ A live-tested **70-mod sandboxed WebAssembly (`mod.wasm`)** Skyblock modpack for
 
 ## Highlights
 
-- **21 first-party Skyblock core mods:** `skyblock_islands 0.2.1` (**`Skyblock (Void)`** world preset, starter chest disabled in SkyForge), `forgiving_void`, `twerking 0.1.1`, `fast_leaf_decay`, `sky_orchards 0.1.1`, `botanypots_wasm 0.2.10`, `exdeorum 0.2.6` (`porcelain_bucket` pickup, rebalanced `infested_leaves`, `open_waila`), `cobblegen 0.1.1`, `snad 0.1.1`, `simple_drawers 0.1.2`, `trashcans 0.1.1`, `pipez_wasm 0.1.0` (clean-room MIT item/fluid/energy pipes + per-side upgrades, GUIs, filters & `open_waila`), `mob_grinding_utils 0.1.2` (3D wall-mounted XP Tap), `lootbags 0.1.3`, `torchmaster_wasm`, `elevator 0.1.1`, `sky_gadgets`, `progression_book 0.2.5` (collapsible sidebar, Claim All modal, mouse pan, rebalanced Prestige Shop w/ Creative Flight), `compact_machines 0.2.2`, `chance_cubes 0.1.3`, `hostile_neural_networks 0.1.2`.
+- **21 first-party Skyblock core mods:** `skyblock_islands 0.2.1` (**`Skyblock (Void)`** world preset, starter chest disabled in SkyForge), `forgiving_void`, `twerking 0.1.1`, `fast_leaf_decay`, `sky_orchards 0.1.1`, `botanypots_wasm 0.2.10`, `exdeorum 0.2.6` (`porcelain_bucket` pickup, rebalanced `infested_leaves`, `open_waila`), `cobblegen 0.1.1`, `snad 0.1.1`, `simple_drawers 0.1.2`, `trashcans 0.1.1`, `pipez_wasm 0.1.0` (clean-room MIT item/fluid/energy pipes + per-side upgrades, GUIs, filters & `open_waila`), `mob_grinding_utils 0.1.2` (3D wall-mounted XP Tap), `lootbags 0.1.3`, `torchmaster_wasm`, `elevator 0.1.1`, `sky_gadgets`, `progression_book 0.2.6` (collapsible sidebar, Claim All modal, mouse pan, rebalanced Prestige Shop w/ Creative Flight, explicit quest load error screen), `compact_machines 0.2.2`, `chance_cubes 0.1.3`, `hostile_neural_networks 0.1.2`.
 - **Major tech, storage & RPG mods:** `ae2_horizon`, `metaae2`, `energizedpower`, `metapower`, `extendedcrafting`, `metamachines`, `metabees`, `metaseeds`, `metamobs`, `apotheosis`, `metaapotheosis`, `metagear`, `iron_chests_next`, `villagers_in_a_box`, `jei_horizon`, `veinbreaker 0.1.2`, `open_waila 0.1.0`, `building_wands 0.1.1`, `chunkmap`, `autopickup`, plus 20 Skyblock content/building mods and 9 client QoL mods.
 - **259 quests across 8 chapters (224 PP)** with custom synergistic **LootBags** tables and safe **Chance Cubes** defaults (`enable_griefing = false`).
 - **Getting started:** pick **World Type: `Skyblock (Void)`** when creating your world (dedicated server: `level-type=skyblock_islands:skyblock`), then run `/island create`.
@@ -34,8 +34,8 @@ version = "0.1.3-alpha"
 published = "2027-01-02"
 game = "26.4.1"
 file = "skyforge_horizon-0.1.3-alpha.hpack"
-sha256 = "7400dc2a550696b24149e334a4f3561d7ec6bbb2d9312a3af88caaf80a89fddd"
-changelog = "70 pure-WASM mods (61 server/both + 9 client-only): added pipez_wasm 0.1.0 (clean-room MIT sandboxed WebAssembly logistics pipes for items, fluids, energy, gas placeholder, and universal pipes with per-side upgrades, Extract & Filter Editor GUIs, copy/clear upgrade recipes, 3D tier-tinted collars, and open_waila tooltips)."
+sha256 = "783f0f971fd2d80280c36bf1ed0453c77ef9d829a9629e9e39de3e9e82881d9f"
+changelog = "70 pure-WASM mods (61 server/both + 9 client-only): added pipez_wasm 0.1.0 (clean-room MIT sandboxed WebAssembly logistics pipes for items, fluids, energy, gas placeholder, and universal pipes with per-side upgrades, Extract & Filter Editor GUIs, copy/clear upgrade recipes, 3D tier-tinted collars, and open_waila tooltips), and bumped progression_book to 0.2.6 (replaces silent fallback to 16 generic quests with an explicit Quest Book Failed to Load error screen)."
 
 [[versions]]
 version = "0.1.2-alpha"
