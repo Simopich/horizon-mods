@@ -109,6 +109,10 @@ jobs:
           path: ${{ runner.temp }}/kept-files
           run-id: ${{ steps.last.outputs.run }}
           github-token: ${{ github.token }}
+      - name: Set aside withdrawn packages after review
+        # The pull request introducing this step has no trusted copy yet.
+        if: hashFiles('base/scripts/withdrawn.py') != ''
+        run: python3 -I base/scripts/withdrawn.py head
       - name: Download its files
         env:
           FILES_KEPT: ${{ runner.temp }}/kept-files
