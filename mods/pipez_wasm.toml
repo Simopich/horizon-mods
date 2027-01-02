@@ -1,0 +1,40 @@
+id = "pipez_wasm"
+kind = "mod"
+name = "Pipez (WASM)"
+summary = "Clean-room sandboxed WebAssembly logistics pipes (Item, Fluid, Energy, Gas placeholder, Universal) with per-side upgrades, filters, GUIs, and Open WAILA."
+description = """
+An independent, MIT-licensed, clean-room **sandboxed WebAssembly (`mod.wasm`)** logistics pipe mod for Horizon (`26.4.1`, `api = "0.2"`), inspired by [Pipez](https://github.com/henkelmax/pipez) by Max Henkel (All Rights Reserved). Contains **zero** upstream code, decompiled output, textures, models, sounds, icons, or localization text.
+
+### Features
+- **5 pipe types** with slim `6x6x6` core, 6-way multipart arms, and exact 64-state voxel/collision shapes:
+  - `pipez_wasm:item_pipe` — Item Pipe
+  - `pipez_wasm:fluid_pipe` — Fluid Pipe
+  - `pipez_wasm:energy_pipe` — Energy Pipe
+  - `pipez_wasm:gas_pipe` — Gas Pipe (registered block, item, recipe, and GUI channel; inert until Horizon adds a chemical capability)
+  - `pipez_wasm:universal_pipe` — Universal Pipe (Item + Fluid + Energy in one pipe with channel tabs)
+- **5 per-side upgrade tiers** matching default Pipez throughput & intervals (`Basic`, `Improved`, `Advanced`, `Ultimate`, and uncraftable `Infinity`):
+  - **Basic**: unlocks Redstone modes (`Ignore`, `Off When Powered`, `On When Powered`)
+  - **Improved**: unlocks Distribution modes (`Nearest First`, `Furthest First`, `Round Robin`, `Random`)
+  - **Advanced+**: unlocks Whitelist/Blacklist, ID & `#tag` filtering, SNBT matching (`Ignore`/`Match`/`Exact`), per-filter Invert, and Destination routing
+- **Per-side upgrade storage** saved inside each upgrade's `minecraft:custom_data` component with readable lore, plus custom crafting serializers **`copy_components`** and **`clear_components`**.
+- **Tools**: **Pipe Wrench** (`Sneak + Right-Click` toggles extract / disconnect on both sides) and **Filter Destination Tool** (`Right-Click` block face to bind, `Sneak + Right-Click` in air to clear).
+- **Custom Extract & Filter Editor GUIs** with keyboard-editable ID/`#tag` and SNBT fields, `Held` copy button, and `Use Tool` destination assignment.
+- **Lag-friendly runtime**: passive pipes return `BlockEntityTickReply::Unchanged` (zero chunk dirtying) and skip 3D collar rendering; extracting pipes draw tier-tinted 3D collars and publish **`open_waila`** tooltips.
+- **Commands**: `/pipez_wasm info`, `/pipez_wasm list`.
+"""
+authors = ["Simopich"]
+owners = ["Simopich"]
+owner_ids = [36771527]
+license = "MIT"
+source = "https://github.com/Simopich/horizon-pipez"
+icon = "icons/pipez_wasm.png"
+categories = ["technology", "transportation"]
+tags = ["pipes", "logistics", "automation", "wasm", "skyblock"]
+
+[[versions]]
+version = "0.1.0"
+published = "2027-01-02"
+game = "26.4.1"
+file = "pipez_wasm-0.1.0.hmod"
+sha256 = "9d809737f227de2ff60ac6c7b8df695f26b7cddbda391b9cdd6a08c321d157ff"
+changelog = "Initial release: 5 clean-room WASM pipe types, 5 per-side upgrade tiers, Extract & Filter Editor GUIs, copy/clear upgrade crafting recipes, Pipe Wrench & Filter Destination Tool, dynamic 3D extract collars, and Open WAILA integration."
