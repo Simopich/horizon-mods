@@ -26,6 +26,14 @@ tags = ["skyblock", "quests", "teams", "prestige"]
 screenshots = ["screenshots/progression_book/1.png"]
 
 [[versions]]
+version = "0.2.6"
+published = "2027-01-02"
+game = "26.4.1"
+file = "progression_book-0.2.6.hmod"
+sha256 = "ff00903309315360dd207722d35d812fe64d0c25a939f1c20d044ccdc8c5ab3c"
+changelog = "Removes silent fallback to the built-in 16-quest Skyblock book when a custom quest file fails to load. Tracks exact ConfigFileError / UTF-8 / empty-TOML errors across config/progression_book-quests.toml and horizon-mod-data/progression_book/quests.toml, and renders a red Quest Book Failed to Load screen in the UI with the exact path and failure reason."
+
+[[versions]]
 version = "0.2.5"
 published = "2026-12-31"
 game = "26.4.1"
